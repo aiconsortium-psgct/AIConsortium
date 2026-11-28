@@ -1,4 +1,4 @@
-import { useState, useRef, useMemo } from "react";
+import { useState, useRef, useMemo, useEffect } from "react";
 import "./team.css";
 import TeamMember from "../../components/TeamMember/TeamMember";
 import { teamDetails } from "../../data/team";
@@ -16,13 +16,15 @@ const roleDisplayLabels: Record<string, string> = {
   "Curriculum Design": "Curriculum Crafters",
   "Student Ambassadors Management": "Campus Voices",
   "AI Alumni Council": "The Alumni Circle",
+  "Ethics & Governance Advisory": "The Guardians",
+  "Design & Brand Communications": "The Storytellers",
+  "Industry & Partnerships Liaison": "The Bridge Builders",
+  "Research & Publications Committee": "The Knowledge Keepers",
   "All": "All"
 };
 
-const AIConsortium = () => {
-  // Get unique roles from team data
-  const allRoles = ["All", ...Array.from(new Set(teamDetails.map(member => member.role)))].filter(Boolean);
 
+const AIConsortium = () => {
   // Derive available years dynamically from members
   const availableYears = useMemo(() => {
     const years = Array.from(
@@ -39,18 +41,39 @@ const AIConsortium = () => {
   const [selectedRole, setSelectedRole] = useState("All");
   const [selectedYear, setSelectedYear] = useState<number>(() => availableYears[0]);
 
+  // Dynamic roles list derived based on selectedYear
+  const allRoles = useMemo(() => {
+    const rolesForYear = Array.from(
+      new Set(
+        teamDetails
+          .filter(member => !member.year || member.year === selectedYear)
+          .map(member => member.role)
+      )
+    ).filter(Boolean);
+    return ["All", ...rolesForYear];
+  }, [selectedYear]);
+
+  // Reset selectedRole to "All" if current selectedRole is not valid for selectedYear
+  useEffect(() => {
+    if (selectedRole !== "All" && !allRoles.includes(selectedRole)) {
+      setSelectedRole("All");
+    }
+  }, [selectedRole, allRoles]);
+
   // Filtered team members based on selected role and selected year
   const filteredMembers = useMemo(() => {
+    const activeRole = allRoles.includes(selectedRole) ? selectedRole : "All";
     return teamDetails.filter(member => {
       // Role filter check
-      const matchesRole = selectedRole === "All" || member.role === selectedRole;
+      const matchesRole = activeRole === "All" || member.role === activeRole;
 
       // Year filter check: member's year must match selectedYear
       const matchesYear = !member.year || member.year === selectedYear;
 
       return matchesRole && matchesYear;
     });
-  }, [selectedRole, selectedYear]);
+  }, [selectedRole, selectedYear, allRoles]);
+
 
   // References to the tab containers for scrolling
   const roleTabsContainerRef = useRef<HTMLDivElement>(null);
@@ -193,8 +216,10 @@ const AIConsortium = () => {
                 linkedin: member.contact.linkedin || undefined
               } : undefined}
               department={member.department}
+              profileUrl={member.profileUrl}
               showViewDetails={false} // Don't show view details button in team page
             />
+
           ))}
         </div>
       </section>

@@ -65,6 +65,16 @@ import Member20 from '../assets/Images/20.png';
 import Member21 from '../assets/Images/21.png';
 import Member22 from '../assets/Images/22.png';
 import Member23 from '../assets/Images/23.png';
+import ArulAnandN from '../assets/Images/Dr.Arul Anand N.png';
+import SanthiV from '../assets/Images/Dr.Santhi V.png';
+import KarthikaL from '../assets/Images/Mrs.Karthika L.png';
+import NirmalaDeviN from '../assets/Images/Ms.Nirmala Devi N.png';
+import SaranyaKG from '../assets/Images/Dr.Saranya K G.png';
+import KavithaC from '../assets/Images/Dr.Kavitha C.png';
+import AdleneAnushaJ from '../assets/Images/Ms.Adlene Anusha J.png';
+import PavithraKS from '../assets/Images/Ms.Pavithra K S.png';
+import KirthikaKM from '../assets/Images/Dr.Kirthika KM.png';
+
 
 
 export interface Team{
@@ -80,7 +90,8 @@ export interface Team{
         linkedin: string | null
     },
     department?: string,
-    year: number
+    year: number,
+    profileUrl?: string
 }
 
 export const teamDetails : Team[] = [
@@ -97,7 +108,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Principal, PSGCT",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/principal.php"
   },
   {
     name: "Dr.G.R Karpagam",
@@ -112,7 +124,8 @@ export const teamDetails : Team[] = [
       linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MjA5Nzk3MzYyMjExNTQ%3D"
   },
   {
     name: "Dr. D.Indumathi",
@@ -127,7 +140,8 @@ export const teamDetails : Team[] = [
       linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTQ3NDg0ODU5OTE2NDY%3D"
   },
   {
     name: "Dr. K.Sathyapriya",
@@ -142,7 +156,8 @@ export const teamDetails : Team[] = [
       linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?Mzg4NTU4NTY4NTA0Mg%3D%3D"
   },
   {
     name: "Dr. Nirmala Varghese",
@@ -157,7 +172,8 @@ export const teamDetails : Team[] = [
       linkedin: null,
     },
     department: "Apparel & Fashion Design",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?MTAzNDMwODE1ODE1OTM%3D"
   },
   {
     name: "Mr. Subramanian S S",
@@ -172,7 +188,8 @@ export const teamDetails : Team[] = [
       linkedin: null,
     },
     department: "Applied Science",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTU3NjkxMzM1NzU0Njk%3D"
   },
   {
     name: "Dr. J. Niresh",
@@ -187,7 +204,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Automobile",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?NTc4ODQ3MzIzNTQxOA%3D%3D"
   },
   {
     name: "Dr. D Brindha",
@@ -217,7 +235,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Biotechnology",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTc5NjgyMTEzNDU0MDQ%3D"
   },
   {
     name: "Dr S Praveenkumar",
@@ -232,7 +251,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Civil Engineering",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?NDUzOTA1MDkyNTY0Ng%3D%3D"
   },
   {
     name: "Dr. S. Bhama",
@@ -247,7 +267,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Computer Application",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?NzM2NDYwMjQ4MzMwMg%3D%3D"
   },
   {
     name: "Dr.D.Sivaraj",
@@ -262,7 +283,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "ECE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTA0MDAwMTEyMzU0MQ%3D%3D"
   },
   {
     name: "Dr. A. Natarajan",
@@ -277,7 +299,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "EEE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTAxMTA1MTYzOTUxNw%3D%3D"
   },
   {
     name: "Dr. R. Surjit",
@@ -292,7 +315,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Fashion Technology",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?MTQ3MjIzMjQwNTUyMjQ%3D"
   },
   {
     name: "Dr. D. Jayaprasanth",
@@ -307,7 +331,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "ICE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?NzM2NTY1NDMzNTMyNQ%3D%3D"
   },
   {
     name: "Dr. R. Senthil Prabha",
@@ -322,7 +347,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Information Technology",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTMwMTA2MzI5MDUyNDM%3D"
   },
   {
     name: "Dr. C. Shanmugam",
@@ -352,7 +378,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Metallurgical Engineering",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTMyNTAyODc0MzUzMQ%3D%3D"
   },
   {
     name: "Mr. R. Rajesh",
@@ -367,7 +394,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Production Engineering",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?MTA4MDIzNDg1ODU1MDI%3D"
   },
   {
     name: "Dr. M.Suresh",
@@ -382,7 +410,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "RAE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MjQ3NTI1ODU2MDYy"
   },
   {
     name: "Dr. R. Murugan",
@@ -397,7 +426,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Textile Technology",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTM3NDkzMjkwNzQ4OQ%3D%3D"
   },
   {
     name: "Dr B Sridevi",
@@ -412,7 +442,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Mathematics",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTM5MjU2Mzc5MDExMDk%3D"
   },
   {
     name: "Dr. P. Kathirvel",
@@ -427,7 +458,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Physics",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?NTI1NTE1OTY5NTg1"
   },
   {
     name: "Dr D Maruthamani",
@@ -442,7 +474,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Chemistry",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?MzU4MjQyODI5MzYwMg%3D%3D"
   },
   {
     name: "Dr D.Dhanalakshmi",
@@ -457,7 +490,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Applied science",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTc2ODUyMTc4NTU1NTc%3D"
   },
   {
     name: "Dr G Sai Sundara Krishnan",
@@ -472,7 +506,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "AMCS",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTcxMDE1NjY1MTIzOQ%3D%3D"
   },
   {
     name: "Dr J Prabhavathi",
@@ -487,7 +522,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "English",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?MTczNDUwMTQ4MTU4Ng%3D%3D"
   },
   {
     name: "Dr.M.Kalpana",
@@ -502,7 +538,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Humanities",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?Njc2OTg1MzA2MTc2OA%3D%3D"
   },
   {
     name: "Mr.M.Prakash",
@@ -517,7 +554,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Library",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://library.psgtech.ac.in/team.php"
   },
   {
     name: "Dr.B.Vinothkumar",
@@ -532,7 +570,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "IT",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?OTMwODExMTQxOTQw"
   },
   {
     name: "Mr.J.Prakash",
@@ -547,7 +586,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTcwMzU2NTczOTU3ODI%3D"
   },
     {
     name: "Ms.C D Anisha",
@@ -577,7 +617,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTgxNDkyNjM1NTY1MDk%3D"
   },
   {
     name: "Mr.A C Ramesh",
@@ -592,7 +633,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?NzMwMzQ1NzU2MzE0Ng%3D%3D"
   },
   {
     name: "Dr.S.Arul Jothi",
@@ -607,7 +649,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTMyMDQ4MTg0MDU5MzM%3D"
   },
   {
     name: "Dr.S.Sivaranjini",
@@ -622,7 +665,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MjA0NDQ3NzQyMzY0Mzk%3D"
   },
     {
     name: "Ms.Dharani",
@@ -652,7 +696,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?NzgxMTkzMTM4NTk2Ng%3D%3D"
   },
   {
     name: "Dr B.Sangeetha",
@@ -667,7 +712,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "IT",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTk4MzU2Mjc5MDUwNzM%3D"
   },
   {
     name: "Dr.N G Gopikarani",
@@ -682,7 +728,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?NDM3MDkyMDEzMzUxNw%3D%3D"
   },
   {
     name: "Dr.R.Rekha",
@@ -697,22 +744,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "IT",
-    year: 2025
-  },
-  {
-    name: "Dr. D.Indumathi",
-    designation: "Associate Professor",
-    role: "AI Alumni Council",
-    image: Indumathi,
-    shortDetails: "",
-    fullDetails: "",
-    achievements: [],
-    contact: {
-        email: "",
-        linkedin: null,
-    },
-    department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?NjM0MTg0MzQ3NTA1Ng%3D%3D"
   },
   {
     name: "Dr.S.Vijayalakshmi",
@@ -727,7 +760,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?MTUzNjE5NDkxNzMyNDc%3D"
   },
   {
     name: "Mr.Veerakumar",
@@ -742,7 +776,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2025
+    year: 2025,
+    profileUrl: "https://psgtech.edu/profile.php?ODc3NTQ4MjAw"
   },
   {
     name: "Dr. G. Thilagavathi",
@@ -757,7 +792,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "Principal, PSGCT",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/principal.php"
   },
   {
     name: "Dr.G.R Karpagam",
@@ -772,7 +808,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MjA5Nzk3MzYyMjExNTQ%3D"
   },
   {
     name: "Dr. D.Indumathi",
@@ -787,7 +824,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTQ3NDg0ODU5OTE2NDY%3D"
   },
   {
     name: "Dr. K.Sathyapriya",
@@ -802,7 +840,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?Mzg4NTU4NTY4NTA0Mg%3D%3D"
   },
   {
     name: "Dr.B.Vinothkumar",
@@ -817,7 +856,152 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "IT",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?OTMwODExMTQxOTQw"
+  },
+  {
+    name: "Dr.Arul Anand N",
+    designation: "Professor",
+    role: "Ethics & Governance Advisory",
+    image: ArulAnandN,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTgzMDM3MzM2MjU4MTY%3D"
+  },
+  {
+    name: "Dr.Santhi V",
+    designation: "Professor",
+    role: "Ethics & Governance Advisory",
+    image: SanthiV,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MjgxMjcyMzE0MzUxOA%3D%3D"
+  },
+  {
+    name: "Mrs.Karthika L",
+    designation: "Assistant Professor",
+    role: "Design & Brand Communications",
+    image: KarthikaL,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTk4NDk4MjkzMg%3D%3D"
+  },
+  {
+    name: "Ms.Nirmala Devi N",
+    designation: "Assistant Professor",
+    role: "Design & Brand Communications",
+    image: NirmalaDeviN,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "IT",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?NjA3MzYxOTU0"
+  },
+  {
+    name: "Dr.Saranya K G",
+    designation: "Associate Professor",
+    role: "Research & Publications Committee",
+    image: SaranyaKG,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTY3ODk5MjY5MDUyMjc%3D"
+  },
+  {
+    name: "Dr.Kavitha C",
+    designation: "Associate Professor",
+    role: "Research & Publications Committee",
+    image: KavithaC,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTE3MDcwMDA1MTcwOA%3D%3D"
+  },
+  {
+    name: "Ms.Adlene Anusha J",
+    designation: "Assistant Professor (Sr. Gr.)",
+    role: "Community Outreach and Operations Managers",
+    image: AdleneAnushaJ,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?NjAzMjY1MDc4NjAxMQ%3D%3D"
+  },
+  {
+    name: "Ms.Pavithra K S",
+    designation: "Assistant Professor",
+    role: "Student Ambassadors Management",
+    image: PavithraKS,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MzA3NDA3ODQy"
+  },
+  {
+    name: "Dr.Kirthika KM",
+    designation: "Assistant Professor (Sr. Gr.)",
+    role: "Student Ambassadors Management",
+    image: KirthikaKM,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTk6MzY3MTU4MQ%3D%3D"
   },
   {
     name: "Mr.J.Prakash",
@@ -832,12 +1016,13 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTcwMzU2NTczOTU3ODI%3D"
   },
   {
     name: "Ms.S.K Abirami",
     designation: "Assistant Professor",
-    role: "Community Outreach and Operations Managers",
+    role: "Curriculum Design",
     image: Abirami,
     shortDetails: "",
     fullDetails: "",
@@ -847,7 +1032,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTgxNDkyNjM1NTY1MDk%3D"
   },
   {
     name: "Mr.A C Ramesh",
@@ -862,7 +1048,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?NzMwMzQ1NzU2MzE0Ng%3D%3D"
   },
   {
     name: "Dr.S.Arul Jothi",
@@ -877,7 +1064,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTMyMDQ4MTg0MDU5MzM%3D"
   },
   {
     name: "Dr.S.Sivaranjini",
@@ -892,7 +1080,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MjA0NDQ3NzQyMzY0Mzk%3D"
   },
   {
     name: "Ms.R.Thirumahal",
@@ -907,7 +1096,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?NzgxMTkzMTM4NTk2Ng%3D%3D"
   },
   {
     name: "Dr B.Sangeetha",
@@ -922,7 +1112,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "IT",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTk4MzU2Mjc5MDUwNzM%3D"
   },
   {
     name: "Dr.N G Gopikarani",
@@ -937,7 +1128,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?NDM3MDkyMDEzMzUxNw%3D%3D"
   },
   {
     name: "Dr.R.Rekha",
@@ -952,7 +1144,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "IT",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?NjM0MTg0MzQ3NTA1Ng%3D%3D"
   },
   {
     name: "Dr.S.Vijayalakshmi",
@@ -967,22 +1160,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
-  },
-  {
-    name: "Dr. D.Indumathi",
-    designation: "Associate Professor",
-    role: "AI Alumni Council",
-    image: Indumathi,
-    shortDetails: "",
-    fullDetails: "",
-    achievements: [],
-    contact: {
-        email: "",
-        linkedin: null,
-    },
-    department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTUzNjE5NDkxNzMyNDc%3D"
   },
   {
     name: "Mr.Veerakumar",
@@ -997,7 +1176,8 @@ export const teamDetails : Team[] = [
         linkedin: null,
     },
     department: "CSE",
-    year: 2026
+    year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?ODc3NTQ4MjAw"
   },
   {
     name: "Ms. Nagasudha C M",
@@ -1013,6 +1193,7 @@ export const teamDetails : Team[] = [
     },
     department: "CSE",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTA3MzQzMDg0OQ%3D%3D"
   },
   {
     name: "Dr. R. Surjit",
@@ -1028,6 +1209,7 @@ export const teamDetails : Team[] = [
     },
     department: "Fashion Technology",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTQ3MjIzMjQwNTUyMjQ%3D"
   },
   {
     name: "M. Sindhu",
@@ -1043,6 +1225,7 @@ export const teamDetails : Team[] = [
     },
     department: "RAE",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTI3NzIwNjEzODYzOTA%3D"
   },
   {
     name: "Dr. R. Rajesh",
@@ -1058,11 +1241,12 @@ export const teamDetails : Team[] = [
     },
     department: "Production Engineering",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTA4MDIzNDg1ODU1MDI%3D"
   },
   {
     name: "Dr. S. Bhama",
     designation: "Assistant Professor (Selection Grade)",
-    role: "Domain Specific Academic Advisors and Innovation Mentors",
+    role: "Industry & Partnerships Liaison",
     image: Member05,
     shortDetails: "",
     fullDetails: "",
@@ -1073,6 +1257,7 @@ export const teamDetails : Team[] = [
     },
     department: "Computer Applications",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?NzM2NDYwMjQ4MzMwMg%3D%3D"
   },
   {
     name: "Dr. A. Mohan",
@@ -1088,6 +1273,7 @@ export const teamDetails : Team[] = [
     },
     department: "Mechanical",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTEyNzQ2MjE3NjYwNDY%3D"
   },
   {
     name: "Dr. B. Padmapriya",
@@ -1103,6 +1289,7 @@ export const teamDetails : Team[] = [
     },
     department: "Biomedical",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTU0NjU5MTM4ODUyMTg%3D"
   },
   {
     name: "Dr. Nirmala Varghese",
@@ -1118,6 +1305,7 @@ export const teamDetails : Team[] = [
     },
     department: "Apparel & Fashion Design",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTAzNDMwODE1ODE1OTM%3D"
   },
   {
     name: "Dr. S. D. Gopal Ram",
@@ -1133,6 +1321,7 @@ export const teamDetails : Team[] = [
     },
     department: "Physics",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTc5Mzg3NjkyMDYxNDQ%3D"
   },
   {
     name: "Dr. D. Maruthamani",
@@ -1148,6 +1337,7 @@ export const teamDetails : Team[] = [
     },
     department: "Chemistry",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MzU4MjQyODI5MzYwMg%3D%3D"
   },
   {
     name: "Dr. J. Niresh",
@@ -1163,6 +1353,7 @@ export const teamDetails : Team[] = [
     },
     department: "Automobile Engineering",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?NTc4ODQ3MzIzNTQxOA%3D%3D"
   },
   {
     name: "Dr. D. Jayaprasanth",
@@ -1178,6 +1369,7 @@ export const teamDetails : Team[] = [
     },
     department: "I&CE",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?NzM2NTY1NDMzNTMyNQ%3D%3D"
   },
   {
     name: "Mr. V. Venkataramanan",
@@ -1193,6 +1385,7 @@ export const teamDetails : Team[] = [
     },
     department: "Biotechnology",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTIwOTA4MDY1NjY0MTA%3D"
   },
   {
     name: "Dr. M. Kalpana",
@@ -1208,21 +1401,7 @@ export const teamDetails : Team[] = [
     },
     department: "Humanities",
     year: 2026,
-  },
-  {
-    name: "Dr. R. Rekha",
-    designation: "Associate Professor",
-    role: "Domain Specific Academic Advisors and Innovation Mentors",
-    image: Member15,
-    shortDetails: "",
-    fullDetails: "",
-    achievements: [],
-    contact: {
-      email: "",
-      linkedin: null,
-    },
-    department: "IT",
-    year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?Njc2OTg1MzA2MTc2OA%3D%3D"
   },
   {
     name: "Dr. Deepak Kumar Satapathy",
@@ -1238,6 +1417,7 @@ export const teamDetails : Team[] = [
     },
     department: "Metallurgical Engineering",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTYyNTI1OTQxMg%3D%3D"
   },
   {
     name: "Dr. B. Sathya",
@@ -1253,6 +1433,7 @@ export const teamDetails : Team[] = [
     },
     department: "EEE",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTE0NTg1NjkzNzU1MTQ%3D"
   },
   {
     name: "Dr. J. Prabhavathi",
@@ -1268,6 +1449,7 @@ export const teamDetails : Team[] = [
     },
     department: "English",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MTczNDUwMTQ4MTU4Ng%3D%3D"
   },
   {
     name: "Dr. G. Venkatraman",
@@ -1283,6 +1465,7 @@ export const teamDetails : Team[] = [
     },
     department: "Civil",
     year: 2026,
+    profileUrl: "http://psgtech.edu/profile.php?MjA5MTEzNDk0OTU5NQ%3D%3D"
   },
   {
     name: "Dr. A. Muthulakshmi",
@@ -1298,6 +1481,7 @@ export const teamDetails : Team[] = [
     },
     department: "Mathematics",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?MjA3NjA0MjE0MTU3OA%3D%3D"
   },
   {
     name: "Mr. Rishan Vikram",
@@ -1313,11 +1497,12 @@ export const teamDetails : Team[] = [
     },
     department: "Textile Technology",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?ODE0NzQ1NTY0"
   },
   {
     name: "Dr. B. Malar",
     designation: "Professor",
-    role: "Domain Specific Academic Advisors and Innovation Mentors",
+    role: "Industry & Partnerships Liaison",
     image: Member22,
     shortDetails: "",
     fullDetails: "",
@@ -1328,6 +1513,7 @@ export const teamDetails : Team[] = [
     },
     department: "AMCS",
     year: 2026,
+    profileUrl: "https://psgtech.edu/profile.php?OTkzNzI0ODM1MzAyNw%3D%3D"
   },
   {
     name: "Dr. R. Venkateswari",
@@ -1343,6 +1529,7 @@ export const teamDetails : Team[] = [
     },
     department: "ECE",
     year: 2026,
-  }
-
+    profileUrl: "https://psgtech.edu/profile.php?MTUyMDk3NTQ4OTM2ODg%3D"
+  },
 ];
+

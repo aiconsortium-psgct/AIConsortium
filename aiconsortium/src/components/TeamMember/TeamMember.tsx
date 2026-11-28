@@ -14,6 +14,7 @@ interface TeamMemberProps {
     linkedin?: string;
   };
   department?: string; // New optional department prop
+  profileUrl?: string; // Optional college profile link
   showViewDetails?: boolean; // New prop to control view details button visibility
 }
 
@@ -26,15 +27,24 @@ const TeamMember: React.FC<TeamMemberProps> = ({
   achievements = [],
   contact = {},
   department,
+  profileUrl,
   showViewDetails = true // Default to true for backward compatibility
 }) => {
   const [showPopup, setShowPopup] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
 
+  const isProfileClickable = !showViewDetails && Boolean(profileUrl);
+
   const handleMouseEnter = () => setIsHovered(true);
   const handleMouseLeave = () => setIsHovered(false);
   const handleOpenPopup = () => setShowPopup(true);
   const handleClosePopup = () => setShowPopup(false);
+
+  const handleCardClick = () => {
+    if (isProfileClickable && profileUrl) {
+      window.open(profileUrl, '_blank', 'noopener,noreferrer');
+    }
+  };
 
   // Render the popup content to be used inside the portal
   const renderPopupContent = () => (
@@ -83,9 +93,10 @@ const TeamMember: React.FC<TeamMemberProps> = ({
   return (
     <>
       <div
-        className="team-member-card"
+        className={`team-member-card ${isProfileClickable ? 'clickable-card' : ''}`}
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
+        onClick={handleCardClick}
       >
         <div className="team-member-image-container">
           <img src={image} alt={`${name}`} className="team-member-image" />
@@ -99,13 +110,29 @@ const TeamMember: React.FC<TeamMemberProps> = ({
           {isHovered && showViewDetails && (
             <button
               className="view-details-btn"
-              onClick={handleOpenPopup}
+              onClick={(e) => {
+                e.stopPropagation();
+                handleOpenPopup();
+              }}
             >
               View Details
             </button>
           )}
+
+          {isHovered && isProfileClickable && (
+            <button
+              className="view-details-btn"
+              onClick={(e) => {
+                e.stopPropagation();
+                handleCardClick();
+              }}
+            >
+              View Profile ↗
+            </button>
+          )}
         </div>
       </div>
+
 
       {/* Render popup using portal to attach it to document.body */}
       {showPopup && ReactDOM.createPortal(

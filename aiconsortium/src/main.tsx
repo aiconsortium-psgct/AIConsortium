@@ -16,6 +16,7 @@ import EventDetail from './pages/Events/EventDetail.tsx';
 import DirectorsDesk from './pages/DirectorsDesk/DirectorsDesk.tsx';
 import Gallery from './pages/Gallery/Gallery.tsx';
 import AIWing from './pages/AIWing/AIWing.tsx';
+import AITools from './pages/AITools/AITools.tsx';
 import ShareButton from './components/ShareButton/ShareButton.tsx';
 
 createRoot(document.getElementById('root')!).render(
@@ -37,7 +38,9 @@ createRoot(document.getElementById('root')!).render(
         <Route path='/directordesk' element={<DirectorsDesk/>}/>
         <Route path='/gallery' element={<Gallery/>}/>
         <Route path='/aiwing' element={<AIWing/>}/>
+        <Route path='/aitools' element={<AITools/>}/>
       </Routes>
     </Router>
   </StrictMode>
 );
+

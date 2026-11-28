@@ -165,6 +165,56 @@ The workshop witnessed enthusiastic participation from faculty, research scholar
     type: 'Workshop',
     image: DrivingSust02,
     gallery: [DrivingSust01, DrivingSust02] 
+  },
+  {
+    id: '8',
+    title: 'AI Skills Passport Program',
+    description: 'An online program equipping students with fundamentals of Artificial Intelligence, Generative AI, sustainability applications and industry-oriented AI use cases, through expert-led sessions and hands-on simulation activities. Open to nominated first- and second-year UG students and first-year PG students. Conducted by experts from 1M1B in collaboration with EY. Coordinators: Dr. B. Sangeetha (IT) and Dr. R. Thirumahal (CSE).',
+    start: '2026-04-04T09:30:00',
+    end: '2026-04-04T12:00:00',
+    location: 'Online',
+    mode: 'online',
+    organizer: 'AI Consortium, PSG College of Technology in collaboration with 1M1B and EY',
+    type: 'Workshop',
+    color: 'var(--color-gray-500)'
+  },
+  {
+    id: '9',
+    title: 'Faculty Development Programme: Research Excellence through AI-Driven Tools for Academics',
+    description: 'A two-hour session introducing faculty to AI-driven tools for research problem identification, data analysis and visualization, AI-assisted academic writing, proposal development and grant writing. Resource person: Dr. Praveen Gujjar, Senior Mentor, 1M1B. Open to faculty members of PSG institutions.',
+    start: '2026-06-15T10:30:00',
+    end: '2026-06-15T12:30:00',
+    location: 'Online',
+    mode: 'online',
+    organizer: 'AI Consortium and Dr. G.R.D. Memorial Library, PSG College of Technology, in association with 1M1B',
+    type: 'Faculty Development Programme',
+    color: 'var(--color-gray-500)'
+  },
+  {
+    id: '10',
+    title: 'Introductory Session: Large Language Models (LLMs) - Understanding the Building Blocks of Generative AI',
+    description: 'Online sessions, 5:30 PM to 7:30 PM daily, open to students. Covers how LLMs process language, hands-on tokenization and embeddings, semantic similarity, the Text to Tokens to Embeddings to LLM response pipeline, and real-world applications.',
+    start: '2026-09-10',
+    end: '2026-09-12',
+    location: 'Online',
+    mode: 'online',
+    organizer: 'PSG AI Consortium, Department of CSE, PSG College of Technology, in association with 1M1B',
+    type: 'Workshop',
+    color: 'var(--color-gray-500)',
+    allDay: true
+  },
+  {
+    id: '11',
+    title: 'Five-Day Faculty Development Programme: AI-Driven Pedagogical Innovations and Outcome-Based Teaching in Engineering Education',
+    description: 'Organized as part of the institution\'s Centenary Celebrations. Covers Outcome-Based Education (OBE), NBA accreditation practices, innovative pedagogical approaches, active learning strategies, AI-assisted assessment and best practices in engineering education. Open to faculty from PSG institutions and other engineering institutions.',
+    start: '2026-11-02',
+    end: '2026-11-06',
+    location: 'Department of Computer Science and Engineering, PSG College of Technology',
+    mode: 'offline',
+    organizer: 'AI Consortium and Computer Science and Engineering Association (CSEA), Department of CSE, PSG College of Technology',
+    type: 'Faculty Development Programme',
+    color: 'var(--color-gray-500)',
+    allDay: true
   }
 ];
 

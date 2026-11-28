@@ -15,6 +15,8 @@ const EventDetail = () => {
 
   // Fetch event data
   useEffect(() => {
+    setActiveSlide(0);
+
     if (!id) {
       setLoading(false);
       return;
@@ -34,9 +36,9 @@ const EventDetail = () => {
 
   // Handle carousel auto-play
   useEffect(() => {
-    if (!event || !event.image) return;
+    if (!event) return;
     
-    const images = event.gallery && event.gallery.length > 0 ? event.gallery : [event.image];
+    const images = event.gallery && event.gallery.length > 0 ? event.gallery : (event.image ? [event.image] : []);
     
     if (images.length <= 1) return;
     
@@ -55,9 +57,10 @@ const EventDetail = () => {
 
   // Navigate carousel
   const goToSlide = (index: number) => {
-    if (!event || !event.image) return;
+    if (!event) return;
     
-    const images = event.gallery && event.gallery.length > 0 ? event.gallery : [event.image];
+    const images = event.gallery && event.gallery.length > 0 ? event.gallery : (event.image ? [event.image] : []);
+    if (images.length === 0) return;
     
     if (index < 0) {
       setActiveSlide(images.length - 1);
@@ -120,12 +123,15 @@ const EventDetail = () => {
 
   // Generate image array for the carousel
   const images = event.gallery && event.gallery.length > 0 ? event.gallery : (event.image ? [event.image] : []);
+  const heroImage = event.image || images[0];
 
   return (
     <div className="event-detail-page">
       <div className='space'>
       <div className="event-detail-hero" style={{ 
-        backgroundImage: `linear-gradient(rgba(29, 36, 64, 0.9), rgba(29, 36, 64, 0.7)), url(${event.image})` 
+        backgroundImage: heroImage
+          ? `linear-gradient(rgba(29, 36, 64, 0.9), rgba(29, 36, 64, 0.7)), url(${heroImage})`
+          : 'linear-gradient(135deg, rgba(29, 36, 64, 0.96), rgba(29, 36, 64, 0.85))'
       }}>
         <div className="event-detail-hero-content">
           <button onClick={() => navigate(-1)} className="back-button">
