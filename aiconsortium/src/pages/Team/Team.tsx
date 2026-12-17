@@ -23,6 +23,40 @@ const roleDisplayLabels: Record<string, string> = {
   "All": "All"
 };
 
+// Seniority rank within a role/department group: lower number appears first
+const getSeniorityRank = (designation?: string): number => {
+  // 0 Principal, 1 Professor, 2 Associate Professor, 3 Asst Prof (Selection Grade),
+  // 4 Asst Prof (Senior Grade), 5 Assistant Professor, 6 Librarian, 99 unknown
+  const d = (designation || '').toLowerCase().replace(/[^a-z]/g, '');
+  if (d.includes('principal')) return 0;
+  if (d.includes('assistantprofessor')) {
+    if (d.includes('selection') || d.includes('slg')) return 3;
+    if (d.includes('senior') || d.includes('srg')) return 4;
+    return 5;
+  }
+  if (d.includes('associateprofessor')) return 2;
+  if (d.includes('professor')) return 1;
+  if (d.includes('librarian')) return 6;
+  return 99;
+};
+
+// Department group rank: 0 = CSE, 1 = IT, 2 = every other department
+const getDepartmentRank = (department?: string): number => {
+  const d = (department || '').toLowerCase().replace(/[^a-z]/g, '');
+  if (d === 'cse' || d === 'computerscienceandengineering') return 0;
+  if (d === 'it' || d === 'informationtechnology') return 1;
+  return 2;
+};
+
+// Patron (the Principal) is always first and Director is always second.
+// Every other role keeps the order in which it first appears in teamDetails.
+const PINNED_ROLES = ['Patron', 'Director'];
+const roleOrder = new Map<string, number>();
+PINNED_ROLES.forEach(r => roleOrder.set(r, roleOrder.size));
+teamDetails.forEach(m => {
+  if (!roleOrder.has(m.role)) roleOrder.set(m.role, roleOrder.size);
+});
+
 
 const AIConsortium = () => {
   // Derive available years dynamically from members
@@ -41,7 +75,7 @@ const AIConsortium = () => {
   const [selectedRole, setSelectedRole] = useState("All");
   const [selectedYear, setSelectedYear] = useState<number>(() => availableYears[0]);
 
-  // Dynamic roles list derived based on selectedYear
+  // Dynamic roles list derived based on selectedYear, ordered with Patron and Director first
   const allRoles = useMemo(() => {
     const rolesForYear = Array.from(
       new Set(
@@ -49,7 +83,9 @@ const AIConsortium = () => {
           .filter(member => !member.year || member.year === selectedYear)
           .map(member => member.role)
       )
-    ).filter(Boolean);
+    )
+      .filter(Boolean)
+      .sort((a, b) => (roleOrder.get(a) ?? 99) - (roleOrder.get(b) ?? 99));
     return ["All", ...rolesForYear];
   }, [selectedYear]);
 
@@ -60,10 +96,10 @@ const AIConsortium = () => {
     }
   }, [selectedRole, allRoles]);
 
-  // Filtered team members based on selected role and selected year
+  // Filtered and ordered team members based on selected role and selected year
   const filteredMembers = useMemo(() => {
     const activeRole = allRoles.includes(selectedRole) ? selectedRole : "All";
-    return teamDetails.filter(member => {
+    const filtered = teamDetails.filter(member => {
       // Role filter check
       const matchesRole = activeRole === "All" || member.role === activeRole;
 
@@ -71,6 +107,19 @@ const AIConsortium = () => {
       const matchesYear = !member.year || member.year === selectedYear;
 
       return matchesRole && matchesYear;
+    });
+
+    // Order by pinned/data role order, then department group (CSE, IT, others),
+    // then academic seniority; ties preserve original teamDetails order.
+    return [...filtered].sort((a, b) => {
+      if (a.role !== b.role) {
+        return (roleOrder.get(a.role) ?? 99) - (roleOrder.get(b.role) ?? 99);
+      }
+      // Department group first: CSE, then IT, then all others.
+      // (To make seniority the primary key instead, swap the next two comparisons.)
+      const deptDiff = getDepartmentRank(a.department) - getDepartmentRank(b.department);
+      if (deptDiff !== 0) return deptDiff;
+      return getSeniorityRank(a.designation) - getSeniorityRank(b.designation);
     });
   }, [selectedRole, selectedYear, allRoles]);
 

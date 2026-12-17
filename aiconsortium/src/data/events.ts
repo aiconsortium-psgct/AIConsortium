@@ -33,6 +33,7 @@ import AIWeekPD08 from '/images/AI WEEK_Panel Discussion_ 03 April 2025/IMG_8554
 //Driving Sustainability through AI: From Concept to Impact
 import DrivingSust01 from '/images/DrivingSustainabilitythroughAI/image01.png';
 import DrivingSust02 from '/images/DrivingSustainabilitythroughAI/image.png';
+import CommitConPoster from '/images/commitcon/commitcon-hackathon.jpeg';
 export interface EventData {
   id: string;
   title: string;
@@ -204,17 +205,18 @@ The workshop witnessed enthusiastic participation from faculty, research scholar
     allDay: true
   },
   {
-    id: '11',
-    title: 'Five-Day Faculty Development Programme: AI-Driven Pedagogical Innovations and Outcome-Based Teaching in Engineering Education',
-    description: 'Organized as part of the institution\'s Centenary Celebrations. Covers Outcome-Based Education (OBE), NBA accreditation practices, innovative pedagogical approaches, active learning strategies, AI-assisted assessment and best practices in engineering education. Open to faculty from PSG institutions and other engineering institutions.',
-    start: '2026-11-02',
-    end: '2026-11-06',
-    location: 'Department of Computer Science and Engineering, PSG College of Technology',
+    id: '12',
+    title: 'CommitCon Hackathon',
+    description: 'A two-day event by the GitHub Campus Club in partnership with the AI Consortium, open to all departments: an Ideathon for first-year students and a Hackathon for second-year students onwards, with a prize pool of ₹24,000. The inauguration ceremony on 9 October at 9:00 AM in the Admin Block Hall features Shri Dhiwakar Kusuma, Senior Technical Partner Manager, GitHub, as Chief Guest, presided over by Dr G R Karpagam, Professor and Head - CSE and Director - PSG AI Consortium.',
+    start: '2026-10-09',
+    end: '2026-10-10',
+    location: 'PSG College of Technology, Coimbatore',
     mode: 'offline',
-    organizer: 'AI Consortium and Computer Science and Engineering Association (CSEA), Department of CSE, PSG College of Technology',
-    type: 'Faculty Development Programme',
+    organizer: 'GitHub Campus Club and Computer Science and Engineering Association (CSEA), PSG College of Technology, in partnership with AI Consortium',
+    type: 'Hackathon',
     color: 'var(--color-gray-500)',
-    allDay: true
+    allDay: true,
+    image: CommitConPoster
   }
 ];
 

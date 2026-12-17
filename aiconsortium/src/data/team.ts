@@ -748,6 +748,22 @@ export const teamDetails : Team[] = [
     profileUrl: "https://www.psgtech.edu/profile.php?NjM0MTg0MzQ3NTA1Ng%3D%3D"
   },
   {
+    name: "Dr. D.Indumathi",
+    designation: "Associate Professor",
+    role: "AI Alumni Council",
+    image: Indumathi,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+        email: "",
+        linkedin: null,
+    },
+    department: "CSE",
+    year: 2025,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTQ3NDg0ODU5OTE2NDY%3D"
+  },
+  {
     name: "Dr.S.Vijayalakshmi",
     designation: "Assistant Professor (Sl.G)",
     role: "AI Alumni Council",
@@ -1148,6 +1164,22 @@ export const teamDetails : Team[] = [
     profileUrl: "https://www.psgtech.edu/profile.php?NjM0MTg0MzQ3NTA1Ng%3D%3D"
   },
   {
+    name: "Dr. D.Indumathi",
+    designation: "Associate Professor",
+    role: "AI Alumni Council",
+    image: Indumathi,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+        email: "",
+        linkedin: null,
+    },
+    department: "CSE",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?MTQ3NDg0ODU5OTE2NDY%3D"
+  },
+  {
     name: "Dr.S.Vijayalakshmi",
     designation: "Assistant Professor (Sl.G)",
     role: "AI Alumni Council",
@@ -1402,6 +1434,22 @@ export const teamDetails : Team[] = [
     department: "Humanities",
     year: 2026,
     profileUrl: "https://psgtech.edu/profile.php?Njc2OTg1MzA2MTc2OA%3D%3D"
+  },
+  {
+    name: "Dr. R. Rekha",
+    designation: "Associate Professor",
+    role: "Domain Specific Academic Advisors and Innovation Mentors",
+    image: Member15,
+    shortDetails: "",
+    fullDetails: "",
+    achievements: [],
+    contact: {
+      email: "",
+      linkedin: null,
+    },
+    department: "IT",
+    year: 2026,
+    profileUrl: "https://www.psgtech.edu/profile.php?NjM0MTg0MzQ3NTA1Ng%3D%3D"
   },
   {
     name: "Dr. Deepak Kumar Satapathy",
